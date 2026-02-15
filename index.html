@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElCaju - Bitcoin privado, incluso sin internet</title>
+  <meta name="description" content="ElCaju: guarda, envía y recibe Bitcoin sin vigilancia, sin KYC y sin depender de una conexión constante. Basado en Cashu + Lightning.">
+  <meta name="theme-color" content="#1A0B2E">
+  <!-- Open Graph -->
+  <meta property="og:title" content="ElCaju - Bitcoin privado, incluso sin internet">
+  <meta property="og:description" content="Guarda, envía y recibe Bitcoin sin vigilancia, sin KYC y sin depender de una conexión constante.">
+  <meta property="og:image" content="img/elcajucubano.png">
+  <meta property="og:type" content="website">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ElCaju - Bitcoin privado, incluso sin internet">
+  <meta name="twitter:description" content="Tu wallet de Cashu. Bitcoin que nadie puede rastrear.">
+  <meta name="twitter:image" content="img/elcajucubano.png">
+  <link rel="icon" type="image/png" href="img/elcajucubano.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <img src="img/elcajucubano.png" alt="ElCaju" class="nav__logo-img">
+        <span class="nav__logo-text">ElCaju</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle-checkbox">
+      <label for="nav-toggle" class="nav__toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav__menu">
+        <a href="#features" class="nav__link" data-i18n="nav_features">Características</a>
+        <a href="#screenshots" class="nav__link" data-i18n="nav_screenshots">Capturas</a>
+        <a href="#how-it-works" class="nav__link" data-i18n="nav_how">Cómo funciona</a>
+        <a href="#download" class="nav__link" data-i18n="nav_download">Descargar</a>
+        <a href="https://github.com/Forte11Cuba/elcaju" class="nav__link nav__link--github" target="_blank" rel="noopener">GitHub</a>
+        <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
+          <span class="lang-toggle__flag" id="lang-flag">EN</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__rain" aria-hidden="true">
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+      <div class="rain-drop"></div><div class="rain-drop"></div><div class="rain-drop"></div>
+    </div>
+    <div class="hero__content container">
+      <div class="hero__text">
+        <h1 class="hero__title"><span data-i18n="hero_title_1">Tu Wallet de Cashu</span><br><span class="hero__title-sub" data-i18n="hero_title_2">Bitcoin privado, incluso sin internet</span></h1>
+        <p class="hero__subtitle" data-i18n="hero_subtitle">Guarda, envía y recibe valor sin vigilancia, sin KYC y sin depender de una conexión constante.</p>
+        <p class="hero__loading" id="hero-loading">Cifra tus monedas...</p>
+        <div class="hero__buttons">
+          <a href="https://github.com/Forte11Cuba/elcaju/releases" class="btn btn--primary" target="_blank" rel="noopener">
+            <svg class="btn__icon" viewBox="0 0 576 512" fill="currentColor"><path d="M420.55 301.93a24 24 0 1 1 24-24 24 24 0 0 1-24 24m-265.1 0a24 24 0 1 1 24-24 24 24 0 0 1-24 24m273.7-144.48l47.94-83a10 10 0 1 0-17.27-10l-48.54 84.07a301.25 301.25 0 0 0-246.56 0L116.18 64.45a10 10 0 1 0-17.27 10l47.94 83C64.53 202.22 8.24 285.55 0 384h576c-8.24-98.45-64.54-181.78-146.85-226.55"/></svg>
+            <span data-i18n="hero_cta">Descargar para Android</span>
+          </a>
+          <a href="https://github.com/Forte11Cuba/elcaju" class="btn btn--glass" target="_blank" rel="noopener">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            <span data-i18n="hero_github">Ver código en GitHub</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__mascot">
+        <video class="hero__mascot-video" autoplay loop muted playsinline poster="img/elcajucubano.png">
+          <source src="img/elcajuanimado.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section__title" data-i18n="features_title">Características</h2>
+      <div class="features__grid">
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+          </div>
+          <h3 class="card__title" data-i18n="feat_privacy_title">Privacidad</h3>
+          <p class="card__text" data-i18n="feat_privacy_text">Tu dinero no deja rastro. Nadie puede ver qué pagas ni a quién.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><path d="M13.41 10.41a10 10 0 0 1 5.59 2.45"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c1.01-.16 2.04-.24 3.09-.24 2.82 0 5.61.93 8.25 2.82"/><line x1="2" x2="22" y1="2" y2="22"/></svg>
+          </div>
+          <h3 class="card__title" data-i18n="feat_offline_title">Offline</h3>
+          <p class="card__text" data-i18n="feat_offline_text">Paga y recibe valor incluso sin internet. Ideal para contextos inestables.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          </div>
+          <h3 class="card__title" data-i18n="feat_multimint_title">Multi-mint</h3>
+          <p class="card__text" data-i18n="feat_multimint_text">No dependes de un solo proveedor. Más resiliencia, menos riesgo.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+          </div>
+          <h3 class="card__title" data-i18n="feat_lightning_title">Lightning</h3>
+          <p class="card__text" data-i18n="feat_lightning_text">Entra y sale Bitcoin al instante, con fees mínimos.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SCREENSHOTS ========== -->
+  <section class="screenshots" id="screenshots">
+    <div class="container">
+      <h2 class="section__title" data-i18n="screenshots_title">Capturas de pantalla</h2>
+      <div class="screenshots__track">
+        <div class="phone-mockup">
+          <img src="img/Captura1.png" alt="ElCaju - Pantalla principal con balance" loading="lazy">
+        </div>
+        <div class="phone-mockup">
+          <img src="img/Captura2.png" alt="ElCaju - Enviar ecash" loading="lazy">
+        </div>
+        <div class="phone-mockup">
+          <img src="img/Captura3.png" alt="ElCaju - Recibir Bitcoin via Lightning" loading="lazy">
+        </div>
+        <div class="phone-mockup">
+          <img src="img/Captura4.png" alt="ElCaju - Selección de mints" loading="lazy">
+        </div>
+        <div class="phone-mockup">
+          <img src="img/Captura5.png" alt="ElCaju - Configuración" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how" id="how-it-works">
+    <div class="container">
+      <h2 class="section__title" data-i18n="how_title">Cómo funciona</h2>
+      <div class="how__steps">
+
+        <div class="step">
+          <div class="step__number">1</div>
+          <h3 class="step__title" data-i18n="step1_title">Crea tu wallet</h3>
+          <p class="step__text" data-i18n="step1_text">12 palabras. Sin cuentas. Sin correos. Sin permisos.</p>
+        </div>
+
+        <div class="step__connector"></div>
+
+        <div class="step">
+          <div class="step__number">2</div>
+          <h3 class="step__title" data-i18n="step2_title">Deposita Bitcoin</h3>
+          <p class="step__text" data-i18n="step2_text">Deposita Bitcoin vía Lightning al instante.</p>
+        </div>
+
+        <div class="step__connector"></div>
+
+        <div class="step">
+          <div class="step__number">3</div>
+          <h3 class="step__title" data-i18n="step3_title">Paga en privado</h3>
+          <p class="step__text" data-i18n="step3_text">Comparte ecash como si fuera efectivo digital.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DOWNLOAD ========== -->
+  <section class="download" id="download">
+    <div class="container">
+      <div class="download__layout">
+        <div class="download__logo">
+          <img src="img/elcajucubano.png" alt="ElCaju" class="download__logo-img">
+        </div>
+        <div class="download__content">
+          <h2 class="download__title" data-i18n="download_title">Descarga ElCaju</h2>
+          <p class="download__subtitle" data-i18n="download_subtitle">Bitcoin que nadie puede rastrear.</p>
+          <a href="https://github.com/Forte11Cuba/elcaju/releases" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            <svg class="btn__icon" viewBox="0 0 576 512" fill="currentColor"><path d="M420.55 301.93a24 24 0 1 1 24-24 24 24 0 0 1-24 24m-265.1 0a24 24 0 1 1 24-24 24 24 0 0 1-24 24m273.7-144.48l47.94-83a10 10 0 1 0-17.27-10l-48.54 84.07a301.25 301.25 0 0 0-246.56 0L116.18 64.45a10 10 0 1 0-17.27 10l47.94 83C64.53 202.22 8.24 285.55 0 384h576c-8.24-98.45-64.54-181.78-146.85-226.55"/></svg>
+            <span data-i18n="download_btn">Descargar para Android</span>
+          </a>
+          <div class="download__badges">
+            <span class="download__badge">Android 7+</span>
+            <span class="download__badge" data-i18n="badge_nokyc">Sin KYC</span>
+            <span class="download__badge" data-i18n="badge_opensource">Open Source</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEVELOPER ========== -->
+  <section class="developer" id="developer">
+    <div class="container">
+      <div class="developer__card">
+        <img src="img/forte11.png" alt="Forte11" class="developer__photo">
+        <div class="developer__info">
+          <span class="developer__label" data-i18n="dev_title">Desarrollado por</span>
+          <h3 class="developer__name">Forte11</h3>
+          <div class="developer__links">
+            <a href="https://github.com/Forte11Cuba" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://x.com/Forte11Cuba" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768"/><path d="M15.2 10.75L20 4"/></svg>
+              <span>X / Twitter</span>
+            </a>
+            <a href="https://primal.net/p/npub1f0rtesc8yd8utjhpgktlltv4t2rftxd5kmkagt5kymt8946pqf7qe90snx" target="_blank" rel="noopener">
+              <img src="img/nostr_logo_blk.svg" alt="Nostr" class="developer__nostr-icon">
+              <span>Nostr</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer__brand">
+        <img src="img/elcajucubano.png" alt="ElCaju" class="footer__logo">
+        <span class="footer__name">ElCaju</span>
+      </div>
+      <div class="footer__links">
+        <a href="https://github.com/Forte11Cuba/elcaju" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://cashu.space" target="_blank" rel="noopener">Cashu.space</a>
+      </div>
+      <p class="footer__copy"><span data-i18n="footer_copy">Hecho con 🧡</span> · <span data-i18n="footer_context">Pensado para contextos adversos</span></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+</body>
+</html>
