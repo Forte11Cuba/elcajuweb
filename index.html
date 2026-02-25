@@ -4,19 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ElCaju - Bitcoin privado, incluso sin internet</title>
-  <meta name="description" content="ElCaju: guarda, envía y recibe Bitcoin sin vigilancia, sin KYC y sin depender de una conexión constante. Basado en Cashu + Lightning.">
+  <meta name="description" content="ElCaju: Cashu wallet for private Bitcoin via Lightning. Store, send and receive ecash with no surveillance, no KYC, works offline.">
   <meta name="theme-color" content="#1A0B2E">
+  <link rel="canonical" href="https://elcaju.me/">
   <!-- Open Graph -->
-  <meta property="og:title" content="ElCaju - Bitcoin privado, incluso sin internet">
-  <meta property="og:description" content="Guarda, envía y recibe Bitcoin sin vigilancia, sin KYC y sin depender de una conexión constante.">
-  <meta property="og:image" content="img/elcajucubano.png">
+  <meta property="og:title" content="ElCaju - Private Bitcoin, even offline">
+  <meta property="og:description" content="Cashu wallet for private Bitcoin via Lightning. No surveillance, no KYC, works offline.">
+  <meta property="og:image" content="https://elcaju.me/img/elcajucubano.png">
+  <meta property="og:url" content="https://elcaju.me/">
   <meta property="og:type" content="website">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ElCaju - Bitcoin privado, incluso sin internet">
-  <meta name="twitter:description" content="Tu wallet de Cashu. Bitcoin que nadie puede rastrear.">
-  <meta name="twitter:image" content="img/elcajucubano.png">
+  <meta name="twitter:title" content="ElCaju - Private Bitcoin, even offline">
+  <meta name="twitter:description" content="Cashu wallet for private Bitcoin via Lightning. No KYC, works offline.">
+  <meta name="twitter:image" content="https://elcaju.me/img/elcajucubano.png">
   <link rel="icon" type="image/png" href="img/elcajucubano.png">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ElCaju",
+    "description": "Cashu wallet for private Bitcoin via Lightning. No surveillance, no KYC, works offline.",
+    "url": "https://elcaju.me",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Android",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "keywords": ["Bitcoin", "Lightning", "Cashu", "ecash", "wallet", "privacy", "offline"],
+    "author": {
+      "@type": "Person",
+      "name": "Forte11",
+      "url": "https://github.com/Forte11Cuba"
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -43,6 +68,7 @@
         <a href="#how-it-works" class="nav__link" data-i18n="nav_how">Cómo funciona</a>
         <a href="#download" class="nav__link" data-i18n="nav_download">Descargar</a>
         <a href="https://github.com/Forte11Cuba/elcaju" class="nav__link nav__link--github" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://primal.net/p/npub1elcaj00feclmvhc9dfrw4qfdntxk5j0ccgx392v5w63qg849e0lqd6q5kx" class="nav__link nav__link--nostr" target="_blank" rel="noopener">Nostr</a>
         <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
           <span class="lang-toggle__flag" id="lang-flag">EN</span>
         </button>
@@ -136,21 +162,27 @@
     <div class="container">
       <h2 class="section__title" data-i18n="screenshots_title">Capturas de pantalla</h2>
       <div class="screenshots__track">
-        <div class="phone-mockup">
+        <div class="phone-mockup" data-lightbox>
           <img src="img/Captura1.png" alt="ElCaju - Pantalla principal con balance" loading="lazy">
         </div>
-        <div class="phone-mockup">
+        <div class="phone-mockup" data-lightbox>
           <img src="img/Captura2.png" alt="ElCaju - Enviar ecash" loading="lazy">
         </div>
-        <div class="phone-mockup">
+        <div class="phone-mockup" data-lightbox>
           <img src="img/Captura3.png" alt="ElCaju - Recibir Bitcoin via Lightning" loading="lazy">
         </div>
-        <div class="phone-mockup">
+        <div class="phone-mockup" data-lightbox>
           <img src="img/Captura4.png" alt="ElCaju - Selección de mints" loading="lazy">
         </div>
-        <div class="phone-mockup">
+        <div class="phone-mockup" data-lightbox>
           <img src="img/Captura5.png" alt="ElCaju - Configuración" loading="lazy">
         </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+        <img class="lightbox__img" id="lightbox-img" src="" alt="">
       </div>
     </div>
   </section>
@@ -256,7 +288,7 @@
       </div>
       <div class="footer__links">
         <a href="https://github.com/Forte11Cuba/elcaju" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://cashu.space" target="_blank" rel="noopener">Cashu.space</a>
+        <a href="https://primal.net/p/npub1elcaj00feclmvhc9dfrw4qfdntxk5j0ccgx392v5w63qg849e0lqd6q5kx" target="_blank" rel="noopener">Nostr</a>
       </div>
       <p class="footer__copy"><span data-i18n="footer_copy">Hecho con 🧡</span> · <span data-i18n="footer_context">Pensado para contextos adversos</span></p>
     </div>

@@ -141,4 +141,29 @@
       navCheckbox.checked = false;
     });
   }
+
+  // Lightbox
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightbox-img');
+  var lightboxClose = document.getElementById('lightbox-close');
+  var mockups = document.querySelectorAll('[data-lightbox]');
+
+  for (var i = 0; i < mockups.length; i++) {
+    mockups[i].addEventListener('click', function () {
+      var img = this.querySelector('img');
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('lightbox--open');
+    });
+  }
+
+  lightboxClose.addEventListener('click', function () {
+    lightbox.classList.remove('lightbox--open');
+  });
+
+  lightbox.addEventListener('click', function (e) {
+    if (e.target === lightbox) {
+      lightbox.classList.remove('lightbox--open');
+    }
+  });
 })();
