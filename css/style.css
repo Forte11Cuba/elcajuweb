@@ -410,6 +410,8 @@ ul { list-style: none; }
   background: linear-gradient(135deg, #5B5FC7, #7B6FDE);
   color: #fff;
   box-shadow: 0 4px 20px rgba(91, 95, 199, 0.4);
+  width: 100%;
+  justify-content: center;
 }
 
 .btn--zapstore:hover {
@@ -667,7 +669,7 @@ ul { list-style: none; }
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 @media (min-width: 768px) {
@@ -682,8 +684,8 @@ ul { list-style: none; }
     text-align: left;
   }
 
-  .download__badges {
-    justify-content: flex-start;
+  .download__meta {
+    text-align: left;
   }
 }
 
@@ -700,24 +702,15 @@ ul { list-style: none; }
 .download__buttons {
   display: flex;
   gap: 0.5rem;
+  width: 100%;
 }
 
-.download__badges {
+.download__meta {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-}
-
-.download__badge {
-  display: inline-block;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(227, 93, 51, 0.25);
-  border-radius: 20px;
-  padding: 0.3rem 0.75rem;
-  font-size: 0.8rem;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.9rem;
   color: var(--gold);
-  font-weight: 500;
 }
 
 /* ===== DEVELOPER ===== */

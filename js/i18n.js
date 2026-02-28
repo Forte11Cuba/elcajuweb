@@ -31,7 +31,7 @@
       download_subtitle: 'Bitcoin que nadie puede rastrear',
       download_btn: 'Descarga directa',
       download_versions: 'Otras versiones',
-      download_zapstore: 'Zapstore - Próximamente',
+      download_zapstore: 'Zapstore',
       badge_nokyc: 'Sin KYC',
       badge_opensource: 'Open Source',
       dev_title: 'Desarrollado por',
@@ -69,7 +69,7 @@
       download_subtitle: 'Bitcoin that nobody can trace',
       download_btn: 'Direct download',
       download_versions: 'Other versions',
-      download_zapstore: 'Zapstore - Coming soon',
+      download_zapstore: 'Zapstore',
       badge_nokyc: 'No KYC',
       badge_opensource: 'Open Source',
       dev_title: 'Developed by',
@@ -99,7 +99,7 @@
     ]
   };
 
-  var currentLang = 'es';
+  var currentLang = 'en';
   var toggleBtn = document.getElementById('lang-toggle');
   var flagSpan = document.getElementById('lang-flag');
   var heroLoading = document.getElementById('hero-loading');

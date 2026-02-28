@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ElCaju - Bitcoin privado, incluso sin internet</title>
+  <title>ElCaju - Private Bitcoin, even offline</title>
   <meta name="description" content="ElCaju: Cashu wallet for private Bitcoin via Lightning. Store, send and receive ecash with no surveillance, no KYC, works offline.">
   <meta name="theme-color" content="#1A0B2E">
   <link rel="canonical" href="https://elcaju.me/">
@@ -63,14 +63,14 @@
       </label>
 
       <div class="nav__menu">
-        <a href="#features" class="nav__link" data-i18n="nav_features">Características</a>
-        <a href="#screenshots" class="nav__link" data-i18n="nav_screenshots">Capturas</a>
-        <a href="#how-it-works" class="nav__link" data-i18n="nav_how">Cómo funciona</a>
-        <a href="#download" class="nav__link" data-i18n="nav_download">Descargar</a>
+        <a href="#features" class="nav__link" data-i18n="nav_features">Features</a>
+        <a href="#screenshots" class="nav__link" data-i18n="nav_screenshots">Screenshots</a>
+        <a href="#how-it-works" class="nav__link" data-i18n="nav_how">How it works</a>
+        <a href="#download" class="nav__link" data-i18n="nav_download">Download</a>
         <a href="https://github.com/Forte11Cuba/elcaju" class="nav__link nav__link--github" target="_blank" rel="noopener">GitHub</a>
         <a href="https://primal.net/p/npub1elcaj00feclmvhc9dfrw4qfdntxk5j0ccgx392v5w63qg849e0lqd6q5kx" class="nav__link nav__link--nostr" target="_blank" rel="noopener">Nostr</a>
         <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
-          <span class="lang-toggle__flag" id="lang-flag">EN</span>
+          <span class="lang-toggle__flag" id="lang-flag">ES</span>
         </button>
       </div>
     </nav>
@@ -93,13 +93,13 @@
     </div>
     <div class="hero__content container">
       <div class="hero__text">
-        <h1 class="hero__title"><span data-i18n="hero_title_1">Tu Wallet de Cashu</span><br><span class="hero__title-sub" data-i18n="hero_title_2">Bitcoin privado, incluso sin internet</span></h1>
-        <p class="hero__subtitle" data-i18n="hero_subtitle">Guarda, envía y recibe valor sin vigilancia, sin KYC y sin depender de una conexión constante.</p>
-        <p class="hero__loading" id="hero-loading">Cifra tus monedas...</p>
+        <h1 class="hero__title"><span data-i18n="hero_title_1">Your Cashu Wallet</span><br><span class="hero__title-sub" data-i18n="hero_title_2">Private Bitcoin, even offline</span></h1>
+        <p class="hero__subtitle" data-i18n="hero_subtitle">Store, send and receive value without surveillance, without KYC and without relying on a constant connection.</p>
+        <p class="hero__loading" id="hero-loading">Encrypt your coins...</p>
         <div class="hero__buttons">
           <a href="#download" class="btn btn--primary">
             <svg class="btn__icon" viewBox="0 0 576 512" fill="currentColor"><path d="M420.55 301.93a24 24 0 1 1 24-24 24 24 0 0 1-24 24m-265.1 0a24 24 0 1 1 24-24 24 24 0 0 1-24 24m273.7-144.48l47.94-83a10 10 0 1 0-17.27-10l-48.54 84.07a301.25 301.25 0 0 0-246.56 0L116.18 64.45a10 10 0 1 0-17.27 10l47.94 83C64.53 202.22 8.24 285.55 0 384h576c-8.24-98.45-64.54-181.78-146.85-226.55"/></svg>
-            <span data-i18n="hero_cta">Descargar App</span>
+            <span data-i18n="hero_cta">Download App</span>
           </a>
           <a href="https://github.com/Forte11Cuba/elcaju" class="btn btn--glass" target="_blank" rel="noopener">
             <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
@@ -118,15 +118,15 @@
   <!-- ========== FEATURES ========== -->
   <section class="features" id="features">
     <div class="container">
-      <h2 class="section__title" data-i18n="features_title">Características</h2>
+      <h2 class="section__title" data-i18n="features_title">Features</h2>
       <div class="features__grid">
 
         <div class="card">
           <div class="card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
           </div>
-          <h3 class="card__title" data-i18n="feat_privacy_title">Privacidad</h3>
-          <p class="card__text" data-i18n="feat_privacy_text">Tu dinero no deja rastro. Nadie puede ver qué pagas ni a quién.</p>
+          <h3 class="card__title" data-i18n="feat_privacy_title">Privacy</h3>
+          <p class="card__text" data-i18n="feat_privacy_text">Your money leaves no trace. Nobody can see what you pay or to whom.</p>
         </div>
 
         <div class="card">
@@ -134,7 +134,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><path d="M13.41 10.41a10 10 0 0 1 5.59 2.45"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c1.01-.16 2.04-.24 3.09-.24 2.82 0 5.61.93 8.25 2.82"/><line x1="2" x2="22" y1="2" y2="22"/></svg>
           </div>
           <h3 class="card__title" data-i18n="feat_offline_title">Offline</h3>
-          <p class="card__text" data-i18n="feat_offline_text">Paga y recibe valor incluso sin internet. Ideal para contextos inestables.</p>
+          <p class="card__text" data-i18n="feat_offline_text">Pay and receive value even without internet. Perfect for unstable contexts.</p>
         </div>
 
         <div class="card">
@@ -142,7 +142,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
           </div>
           <h3 class="card__title" data-i18n="feat_multimint_title">Multi-mint</h3>
-          <p class="card__text" data-i18n="feat_multimint_text">No dependes de un solo proveedor. Más resiliencia, menos riesgo.</p>
+          <p class="card__text" data-i18n="feat_multimint_text">Don't depend on a single provider. More resilience, less risk.</p>
         </div>
 
         <div class="card">
@@ -150,7 +150,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
           </div>
           <h3 class="card__title" data-i18n="feat_lightning_title">Lightning</h3>
-          <p class="card__text" data-i18n="feat_lightning_text">Entra y sale Bitcoin al instante, con fees mínimos.</p>
+          <p class="card__text" data-i18n="feat_lightning_text">Bitcoin in and out instantly, with minimal fees.</p>
         </div>
 
       </div>
@@ -160,7 +160,7 @@
   <!-- ========== SCREENSHOTS ========== -->
   <section class="screenshots" id="screenshots">
     <div class="container">
-      <h2 class="section__title" data-i18n="screenshots_title">Capturas de pantalla</h2>
+      <h2 class="section__title" data-i18n="screenshots_title">Screenshots</h2>
       <div class="screenshots__track">
         <div class="phone-mockup" data-lightbox>
           <img src="img/Captura1.png" alt="ElCaju - Pantalla principal con balance" loading="lazy">
@@ -181,7 +181,7 @@
 
       <!-- Lightbox -->
       <div class="lightbox" id="lightbox">
-        <button class="lightbox__close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+        <button class="lightbox__close" id="lightbox-close" aria-label="Close">&times;</button>
         <img class="lightbox__img" id="lightbox-img" src="" alt="">
       </div>
     </div>
@@ -190,29 +190,29 @@
   <!-- ========== HOW IT WORKS ========== -->
   <section class="how" id="how-it-works">
     <div class="container">
-      <h2 class="section__title" data-i18n="how_title">Cómo funciona</h2>
+      <h2 class="section__title" data-i18n="how_title">How it works</h2>
       <div class="how__steps">
 
         <div class="step">
           <div class="step__number">1</div>
-          <h3 class="step__title" data-i18n="step1_title">Crea tu wallet</h3>
-          <p class="step__text" data-i18n="step1_text">12 palabras. Sin cuentas. Sin correos. Sin permisos.</p>
+          <h3 class="step__title" data-i18n="step1_title">Create your wallet</h3>
+          <p class="step__text" data-i18n="step1_text">12 words. No accounts. No emails. No permissions.</p>
         </div>
 
         <div class="step__connector"></div>
 
         <div class="step">
           <div class="step__number">2</div>
-          <h3 class="step__title" data-i18n="step2_title">Deposita Bitcoin</h3>
-          <p class="step__text" data-i18n="step2_text">Deposita Bitcoin vía Lightning al instante.</p>
+          <h3 class="step__title" data-i18n="step2_title">Deposit Bitcoin</h3>
+          <p class="step__text" data-i18n="step2_text">Deposit Bitcoin via Lightning instantly.</p>
         </div>
 
         <div class="step__connector"></div>
 
         <div class="step">
           <div class="step__number">3</div>
-          <h3 class="step__title" data-i18n="step3_title">Paga en privado</h3>
-          <p class="step__text" data-i18n="step3_text">Comparte ecash como si fuera efectivo digital.</p>
+          <h3 class="step__title" data-i18n="step3_title">Pay privately</h3>
+          <p class="step__text" data-i18n="step3_text">Share ecash like digital cash.</p>
         </div>
 
       </div>
@@ -227,25 +227,25 @@
           <img src="img/elcajucubano.png" alt="ElCaju" class="download__logo-img">
         </div>
         <div class="download__content">
-          <h2 class="download__title" data-i18n="download_title">Descarga ElCaju</h2>
-          <p class="download__subtitle" data-i18n="download_subtitle">Bitcoin que nadie puede rastrear</p>
-          <div class="btn btn--zapstore btn--lg btn--disabled">
+          <h2 class="download__title" data-i18n="download_title">Download ElCaju</h2>
+          <p class="download__subtitle" data-i18n="download_subtitle">Bitcoin that nobody can trace</p>
+          <a href="https://zapstore.dev/apps/naddr1qqyk6efwv4kxxct2w5q3samnwvaz7tmjv4kxz7fw0fshqum5daex2tnyv4mqygx078vnm6ww87m97pt2gm4gztv6e44yn7xzp5f2n9rk5gzpafwtlcpsgqqq0c9sfjrrjq" class="btn btn--zapstore btn--lg" target="_blank" rel="noopener">
             <img src="img/zapstore.png" alt="zapstore" class="btn__icon-img">
-            <span data-i18n="download_zapstore">Zapstore - Próximamente</span>
-          </div>
+            <span data-i18n="download_zapstore">Zapstore</span>
+          </a>
           <div class="download__buttons">
             <a href="https://github.com/Forte11Cuba/elcaju/releases/latest/download/elcaju-universal.apk" class="btn btn--primary btn--sm" target="_blank" rel="noopener">
               <svg class="btn__icon" viewBox="0 0 576 512" fill="currentColor"><path d="M420.55 301.93a24 24 0 1 1 24-24 24 24 0 0 1-24 24m-265.1 0a24 24 0 1 1 24-24 24 24 0 0 1-24 24m273.7-144.48l47.94-83a10 10 0 1 0-17.27-10l-48.54 84.07a301.25 301.25 0 0 0-246.56 0L116.18 64.45a10 10 0 1 0-17.27 10l47.94 83C64.53 202.22 8.24 285.55 0 384h576c-8.24-98.45-64.54-181.78-146.85-226.55"/></svg>
-              <span data-i18n="download_btn">Descarga directa</span>
+              <span data-i18n="download_btn">Direct download</span>
             </a>
             <a href="https://github.com/Forte11Cuba/elcaju/releases/latest" class="btn btn--glass btn--sm" target="_blank" rel="noopener">
-              <span data-i18n="download_versions">Otras versiones</span>
+              <span data-i18n="download_versions">Other versions</span>
             </a>
           </div>
-          <div class="download__badges">
-            <span class="download__badge">Android 7+</span>
-            <span class="download__badge" data-i18n="badge_nokyc">Sin KYC</span>
-            <span class="download__badge" data-i18n="badge_opensource">Open Source</span>
+          <div class="download__meta">
+            <span>Android 7+</span>
+            <span data-i18n="badge_nokyc">No KYC</span>
+            <span data-i18n="badge_opensource">Open Source</span>
           </div>
         </div>
       </div>
@@ -258,7 +258,7 @@
       <div class="developer__card">
         <img src="img/forte11.png" alt="Forte11" class="developer__photo">
         <div class="developer__info">
-          <span class="developer__label" data-i18n="dev_title">Desarrollado por</span>
+          <span class="developer__label" data-i18n="dev_title">Developed by</span>
           <h3 class="developer__name">Forte11</h3>
           <div class="developer__links">
             <a href="https://github.com/Forte11Cuba" target="_blank" rel="noopener">
@@ -290,7 +290,7 @@
         <a href="https://github.com/Forte11Cuba/elcaju" target="_blank" rel="noopener">GitHub</a>
         <a href="https://primal.net/p/npub1elcaj00feclmvhc9dfrw4qfdntxk5j0ccgx392v5w63qg849e0lqd6q5kx" target="_blank" rel="noopener">Nostr</a>
       </div>
-      <p class="footer__copy"><span data-i18n="footer_copy">Hecho con 🧡</span> · <span data-i18n="footer_context">Pensado para contextos adversos</span></p>
+      <p class="footer__copy"><span data-i18n="footer_copy">Made with 🧡</span> · <span data-i18n="footer_context">Built for adverse contexts</span></p>
     </div>
   </footer>
 
